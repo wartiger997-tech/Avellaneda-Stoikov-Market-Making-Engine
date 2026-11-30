@@ -1,0 +1,25 @@
+# Upstream cache (disposable reference clones)
+.upstream_cache/
+
+# Secrets & environment
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+
+# Build / output
+*.log
+output/
+
+# Rust build artifacts
+target/
+
+# SQLite state
+*.db
+*.sqlite
+*.sqlite3
